@@ -60,7 +60,7 @@ def fig_caz_block():
     ax.add_patch(cb)
     ax.text(5.0, 5.93, 'Communication Board',
             ha='center', va='center', fontsize=11, fontweight='bold')
-    ax.text(5.0, 5.55, 'routes / gates / integrates',
+    ax.text(5.0, 5.55, 'routes / gates / integrates / broadcasts',
             ha='center', va='center', fontsize=9, color='#444')
 
     # Z+ modulator (left)
